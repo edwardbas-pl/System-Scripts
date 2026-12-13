@@ -1,3 +1,6 @@
 File_Organizer/build
 File_Organizer/dist
 File_Organizer/venv
+*/venv
+*/build
+*/dist

@@ -1,0 +1,7 @@
+altgraph==0.17.5
+mutagen==1.48.1
+natsort==8.4.0
+packaging==26.4
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+setuptools==84.2.1
